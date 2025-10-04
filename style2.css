@@ -1,0 +1,30 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Times New Roman', Times, serif;
+    background-color: rgb(253, 228, 196);
+    color: black;
+}
+header{
+    background-color: rgb(229, 228, 172);
+    color: cornsilk;
+}
+nav{
+    color: darkmagenta;
+    text-decoration: overline;
+    margin: 0 13px;
+    font-weight: bold;
+}
+button{
+    background-color: darkseagreen;
+    color: black;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: palevioletred;
+}
+.bgimage{
+    background-image: url(showroom.jpg)
+}
